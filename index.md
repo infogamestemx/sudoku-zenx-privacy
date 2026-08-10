@@ -1,6 +1,7 @@
 # Privacy Policy for Sudoku ZenX
 
 **Developer:** GameSTEMx
+
 **Last updated:** August 11, 2026
 
 This Privacy Policy describes how **Sudoku ZenX** ("the app", "we", "us") collects, uses, and shares information when you use our mobile application.
